@@ -1,0 +1,3 @@
+- insert:
+    - id: disk-map
+      name: '@local/dsh-disk-map'

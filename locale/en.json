@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Disk map",
+    "description": "Adds Disk map to the sidebar so you can see what uses space on this Mac and clean it up. Open a folder, then move selected items from your home folder to the Trash, or empty the Trash. The disk is only read until you confirm. System files, the home folder itself, the Library folder, and the DeepSeek Harness profile stay put unless you turn on Allow removing protected items. The Trash and the disk root stay put either way. Sizes come from a disk walk and can differ from Finder when folders are unreadable."
+  }
+}
